@@ -1,3 +1,0 @@
-prefix_rule(pattern=["git", "fetch"], decision="allow")
-prefix_rule(pattern=["git", "ls-remote"], decision="allow")
-prefix_rule(pattern=[".specify/scripts/bash/create-new-feature.sh"], decision="allow")
