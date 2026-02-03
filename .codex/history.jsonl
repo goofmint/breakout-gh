@@ -20,3 +20,4 @@
 {"session_id":"019c211a-874c-70c1-8ca5-70109960cc7c","ts":1770084702,"text":"Uncaught SyntaxError: Identifier 'maxY' has already been declared"}
 {"session_id":"019c211a-874c-70c1-8ca5-70109960cc7c","ts":1770084833,"text":"Uncaught SyntaxError: Identifier 'maxX' has already been declaredUnderstand this error バカなの？"}
 {"session_id":"019c211a-874c-70c1-8ca5-70109960cc7c","ts":1770084951,"text":"動いた！開始までのカウントダウン（3秒）を追加して。あと、バーが一番下のブロックに重なっているので、もっと下で"}
+{"session_id":"019c211a-874c-70c1-8ca5-70109960cc7c","ts":1770085649,"text":"遊び方や説明をREADME.mdとして書いて。英語で"}
