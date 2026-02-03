@@ -6,7 +6,7 @@ A JavaScript snippet that turns a GitHub profile Contribution Graph into a playa
 
 1. Open a GitHub profile page with a visible Contribution Graph.
 2. Open Chrome DevTools.
-3. Paste the snippet into the Console and press Enter.
+3. Paste [the snippet](https://raw.githubusercontent.com/goofmint/breakout-gh/refs/heads/main/src/snippet/contribution-breakout.js) into the Console and press Enter.
 4. Move the paddle with the mouse or keyboard:
    - Arrow Left / Arrow Right
    - H / L
